@@ -1,0 +1,163 @@
+.scheme-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.scheme-card:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.scheme-card-header {
+  padding: 20px 20px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.scheme-meta-top {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.scheme-category-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  border: 1.5px solid;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.scheme-state-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #fff3e0;
+  color: #e65100;
+  border: 1.5px solid #ff9800;
+}
+
+.scheme-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.35;
+  margin: 0 0 6px;
+}
+
+.scheme-ministry {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0;
+}
+
+.scheme-card-body {
+  padding: 16px 20px;
+  flex: 1;
+}
+
+.scheme-description {
+  font-size: 0.92rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.section-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+/* Eligibility Chips */
+.eligibility-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.e-chip {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.age-chip    { background: #e3f2fd; color: #1565c0; }
+.income-chip { background: #e8f5e9; color: #2e7d32; }
+.gender-chip { background: #fce4ec; color: #880e4f; }
+.occ-chip    { background: #fff3e0; color: #e65100; }
+
+/* Documents */
+.doc-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.doc-item {
+  font-size: 0.87rem;
+  color: #444;
+  padding: 4px 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  border-bottom: 1px dashed #f0f0f0;
+}
+
+.doc-item:last-child { border-bottom: none; }
+
+.doc-bullet {
+  color: #1a4694;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Footer / Apply Button */
+.scheme-card-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.apply-btn {
+  display: block;
+  text-align: center;
+  background: #1a4694;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  transition: background 0.2s;
+  letter-spacing: 0.3px;
+}
+
+.apply-btn:hover {
+  background: #e65100;
+}
+
+@media (max-width: 480px) {
+  .scheme-card-header,
+  .scheme-card-body,
+  .scheme-card-footer {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+}
